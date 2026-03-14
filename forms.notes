@@ -1,0 +1,16 @@
+Forms in html
+
+through using a particular form tag <form> we are going to send the data to 
+    backend using action attribute and method attribute.
+    action attribute is used to specify the url where the form data will be sent when the form is submitted.
+    method attribute is used to specify the HTTP method (GET or POST) to be used when submitting the form data to the server.
+    <form action="url" method="GET/POST">   
+        <!-- form elements go here -->
+    </form>
+    inside the form we are going to add different types of elements
+    1. input - which carries type attribute- text, number, email, password, radio, checkbox, file, date, submit, reset, button. 
+       placeholder:which provides basic information that an input field carries.
+       name: which is used to identify the form data after submission.(python flask)
+       required: which is used to make the input field mandatory.
+    2. select - which is used to create a dropdown list.
+    
